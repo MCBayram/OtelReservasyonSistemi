@@ -1,0 +1,6 @@
+@HotelReservationSystemV3.HTTP_HostAddress = http://localhost:5250
+
+GET {{HotelReservationSystemV3.HTTP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

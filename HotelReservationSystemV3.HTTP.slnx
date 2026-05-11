@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HotelReservationSystemV3.Application/HotelReservationSystemV3.Application.csproj" />
+  <Project Path="HotelReservationSystemV3.Domain/HotelReservationSystemV3.Domain.csproj" />
+  <Project Path="HotelReservationSystemV3.HTTP/HotelReservationSystemV3.HTTP.csproj" />
+  <Project Path="HotelReservationSystemV3.Infrastructure/HotelReservationSystemV3.Infrastructure.csproj" />
+</Solution>
